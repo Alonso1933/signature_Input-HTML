@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="./firma.css">
+</head>
+
+<body>
+    <div class="divElemtosCentrados">
+        <button class="button redBtn" onclick="limpiarFirma()">Limpiar firma</button>
+        <button class="button greenBtn" onclick="guardarFirma()">Guardar firma</button>
+    </div>
+
+    <div class="divElemtosCentrados">
+        <svg id="canvas" class="svgFirma" width="600" height="200"></svg>
+    </div>
+
+    <div class="divElemtosCentrados">
+        <img id="firmaImg" hidden />
+        <textarea id="firmaBase64" hidden></textarea>
+    </div>
+
+    <script src="./firma.js"></script>
+</body>
+
+</html>
