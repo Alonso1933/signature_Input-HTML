@@ -1,4 +1,4 @@
-var svg = document.getElementById("canvas");
+var svg = document.getElementById("canvasSvg");
 
 var dibujar = false;
 var pathActual = null;
